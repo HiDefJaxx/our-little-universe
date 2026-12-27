@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#122c50">
+<meta name="robots" content="noindex,nofollow">
+<title>Our Little Universe • Avery & Leah</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+<main class="universe">
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div class="atmosphere" aria-hidden="true"><div class="nebula nebula-a"></div><div class="nebula nebula-b"></div><div class="cloud-bank"></div><div class="cloud-bank bank-two"></div></div>
+  <div class="halo" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="monogram">A<span>♡</span>L</div>
+    <div class="since">August 27, 2026</div>
+    <button class="music" id="musicToggle" hidden aria-label="Play background music"><span class="music-icon">♫</span><span id="musicLabel">Music off</span></button>
+  </header>
+  <button class="moon" id="moon" aria-label="A hidden surprise on the moon" disabled><span class="moon-shine"></span></button>
+  <section class="intro" id="intro">
+    <div class="orbit-mark" aria-hidden="true"><span>✦</span><i></i><b>♡</b><i></i><span>✦</span></div>
+    <p class="eyebrow">Avery & Leah</p>
+    <h1>Our little<br><em>universe.</em></h1>
+    <div class="intro-rule"><span></span>✧<span></span></div>
+    <p class="intro-copy">Out of all the people in this world,<br> I'm so thankful our paths crossed.</p>
+    <p class="milestone">Four months of us. A lifetime of memories ahead.</p>
+    <button class="primary" id="enter">Enter our universe <span>✧</span></button>
+  </section>
+  <section id="explore" class="explore" hidden>
+    <div class="explore-heading"><p class="eyebrow">Our favorite moments</p><h2>Every star, a memory.</h2><p id="instruction">Tap a glowing star to discover it.</p></div>
+    <div class="star-map" id="starMap">
+      <canvas id="heartLines" aria-hidden="true"></canvas>
+      <div id="starButtons"></div>
+      <div class="map-center" aria-hidden="true"><span>A</span> <i>♡</i> <span>L</span></div>
+    </div>
+    <div class="memory-progress">
+      <div id="progressDots" class="progress-dots" aria-hidden="true"></div>
+      <p id="progressText" aria-live="polite">0 of 8 stars discovered</p>
+      <button class="primary letter-button" id="openLetter" hidden>For you, my love <span>♡</span></button>
+    </div>
+    <button id="backHome" class="quiet-button">Back to the beginning</button>
+  </section>
+  <footer class="footer"><span class="footer-heart">♡</span><span><strong id="days">122</strong> days together and counting</span></footer>
+</main>
+<dialog class="gallery" id="gallery" aria-label="Our memories">
+  <div class="gallery-shell">
+    <div class="gallery-top"><span id="galleryCount" aria-live="polite"></span><button class="round close" id="closeGallery" aria-label="Close memory">×</button></div>
+    <div class="photo-wrap" id="photoWrap"><img id="photo" alt=""></div>
+    <div class="gallery-bottom">
+      <button class="round" id="prevPhoto" aria-label="Previous photo">‹</button>
+      <div class="gallery-dots" id="galleryDots"></div>
+      <button class="round" id="nextPhoto" aria-label="Next photo">›</button>
+    </div>
+    <button class="quiet-button gallery-return" id="returnStars">Return to the stars</button>
+  </div>
+</dialog>
+<dialog class="letter" id="letter" aria-labelledby="letterTitle">
+  <div class="letter-inner">
+    <button class="round letter-close" id="closeLetter" aria-label="Close letter">×</button>
+    <div class="letter-ornament">✧ ♡ ✧</div>
+    <p class="eyebrow">December 27, 2026</p>
+    <h2 id="letterTitle">To my beautiful Leah,</h2>
+    <p>Happy four months, baby! I'm so thankful for you and for the memories we've made together. From our trips and dates to the moments where we're just laughing and being ourselves, I'm happy I get to share them with you.</p>
+    <p>I love how caring you are, and it warms my heart seeing you spend time with the girls. I hope you know how much I appreciate you, not just for the things you do, but for the person you are.</p>
+    <p>I'm looking forward to growing together, learning more about each other and making even more memories. Thank you for being you, and thank you for these four months.</p>
+    <p class="letter-sign">I love you, Leah. 💙<br>Always, Avery</p>
+    <button class="primary" id="replay">Explore again <span>♡</span></button>
+  </div>
+</dialog>
+<dialog class="moon-message" id="moonMessage" aria-label="A little surprise">
+  <div class="moon-inner"><button class="round letter-close" id="closeMoon" aria-label="Close surprise">×</button><span class="moon-icon">☾</span><h2>To the moon & back.</h2><p>Even on the days we're apart, I hope you always feel loved. I'm thankful I get to love you.</p><button class="primary" id="moonReturn">Back to our stars <span>♡</span></button></div>
+</dialog>
+</body>
+</html>
